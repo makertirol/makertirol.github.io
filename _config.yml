@@ -3,7 +3,7 @@ description: Worum es hier geht
 author: Vorname Nachname
 url: https://benutzername.github.io
 lang: de
-timezone: Europe/Berlin
+timezone: Europe/Vienna
 permalink: /:year/:title/
 show_excerpts: true
 theme: minima
