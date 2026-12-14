@@ -1,0 +1,29 @@
+---
+---
+@import "minima";
+
+/* === Ab hier starten deine eigenen Layout-Anpassungen === */
+
+/* 1. Textspalte etwas breiter machen (Standard ist 800px) */
+.wrapper {
+  max-width: 960px;
+}
+
+/* 2. Hintergrund- und Textfarbe anpassen */
+body {
+  background-color: #f8f9fa;
+  color: #222222;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* 3. Links in einer eigenen Akzentfarbe (z. B. ein kräftiges Blau oder Grün) */
+a, a:visited {
+  color: #0066cc;
+}
+
+/* 4. Kopfzeile (Header) optisch abheben */
+.site-header {
+  background-color: #ffffff;
+  border-top: 4px solid #0066cc;
+  border-bottom: 1px solid #e0e0e0;
+}
